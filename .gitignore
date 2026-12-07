@@ -1,0 +1,17 @@
+# Ignore everything by default so personal data, CVs, offers, and outputs are never committed
+*
+
+# Allowlist: files explicitly shared in this repository
+!.gitignore
+!AGENT.md
+
+!profile/
+!profile/experience.md
+!profile/projects.md
+!profile/skills_matrix.md
+
+!rules/
+!rules/**
+
+!prompts/
+!prompts/**
